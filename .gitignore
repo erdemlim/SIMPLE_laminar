@@ -1,0 +1,4 @@
+# large meshes and VTK output are not kept in git
+lid_veryfiner2.vog
+*.ccm
+*.vtu
